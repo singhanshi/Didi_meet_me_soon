@@ -1,5 +1,7 @@
 # Didi_meet_me_soon-Game
 
+https://singhanshi.github.io/Didi_meet_me_soon/
+
 A small 2D pixel-based game built using HTML5 Canvas and JavaScript.
 
 This project focuses on simple interaction, movement mechanics, and spatial design within a compact indoor environment. Two characters start in different rooms and navigate the space to find each other.
